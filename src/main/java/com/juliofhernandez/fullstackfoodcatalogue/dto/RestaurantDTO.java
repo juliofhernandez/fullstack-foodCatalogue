@@ -11,9 +11,6 @@ import lombok.NoArgsConstructor;
 @AllArgsConstructor
 @NoArgsConstructor
 public class RestaurantDTO {
-    @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
-    // Generated value will be auto-incremented by the database when a new restaurant is added
     private int id;
     private String name;
     private String address;

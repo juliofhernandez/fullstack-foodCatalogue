@@ -9,6 +9,7 @@ import org.springframework.web.bind.annotation.*;
 
 @RestController
 @RequestMapping("/foodCatalogue")
+@CrossOrigin // Allow cross-origin requests for this controller, e.g. from the frontend Angular application
 public class FoodCatalogueController {
 
     private FoodCatalogueService foodCatalogueService;
